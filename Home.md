@@ -1,1 +1,1 @@
-Welcome to the Django-Nuxt-Docker-AWS-Cookiecutter wiki!
+This wiki is used for storing info on deploying your generated app to AWS, as well as instructions on easy set-up of different AWS services. 
