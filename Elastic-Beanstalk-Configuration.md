@@ -31,7 +31,7 @@
           * Leave rest as default and click _**Save**_
      * Now you should be able to edit the _**Load balance**_ tab.
           * Make sure _**Application Load Balancer**_ is selected
-          * Under _**Listeners **_click _**Add listener**_
+          * Under _**Listeners**_ click _**Add listener**_
                * Listener port - 443
                * Listener protocol - HTTPS
                * SSL certificate - SSL Certificate that you created previously
